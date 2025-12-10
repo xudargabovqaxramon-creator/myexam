@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+ a { 
+text-decoration: none;
+}
+
+ul, ol {
+margin-bottom: 0;
+padding-bottom: 0;
+}
+
+p{
+  margin: 0;
+  padding: 0;
+}
+
+table thead tr{
+  --bs-table-bg: rgb(156, 156 , 156) !important
+}
+
+
+table tbody tr:nth-child(even){
+  --bs-table-bg: red  !important
+}
